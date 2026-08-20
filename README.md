@@ -1,4 +1,5 @@
 ## Hi 👋 I am Vishmi Vithanage
+A passionate full-stack developer from Sri Lanka
 
 <!--
 **VishmiVithanage/VishmiVithanage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
